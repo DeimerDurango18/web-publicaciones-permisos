@@ -1,0 +1,9 @@
+{
+  "application": "EPOS Permission Manager",
+  "version": "1.0.0",
+  "publisher": "durangosys",
+  "fileName": "EPOS-Permission-Manager-Setup.exe",
+  "downloadUrl": "/api/download",
+  "releaseDate": "2026-12-01",
+  "description": "Instalador oficial de EPOS Permission Manager."
+}
