@@ -3,15 +3,8 @@ compatibility_date = "2025-01-01"
 pages_build_output_dir = "./dist"
 
 # Funciones de API de Cloudflare Pages (disponibles en /api/...)
-
-[[d1_databases]]
-binding = "DB"
-database_name = "durangosys-epos"
-database_id = "f58084f2-7ec8-4ca2-a09d-724a9a89044d"
-
-[[r2_buckets]]
-binding = "INSTALLERS"
-bucket_name = "durangosys-epos-installers"
+# Los bindings D1 (DB) y R2 (INSTALLERS) se configuran desde el dashboard
+# de Cloudflare Pages > Configuración > Funciones > Bindings
 
 [vars]
 APP_NAME = "EPOS Permission Manager"
