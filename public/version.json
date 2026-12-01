@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager-Setup.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.1/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.0/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-01",
   "description": "Instalador oficial de EPOS Permission Manager. Versión estable para Windows."
 }
