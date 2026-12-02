@@ -1,3 +1,5 @@
+import { useEffect, useRef, useState } from "react";
+import { Check, Copy } from "lucide-react";
 import { APP_NAME } from "../config";
 import { formatReleaseDate, getFileName } from "../utils/format";
 
@@ -7,6 +9,44 @@ function Row({ label, children }) {
       <strong>{label}</strong>
       <span>{children}</span>
     </div>
+  );
+}
+
+function HashRow({ sha256 }) {
+  const [copied, setCopied] = useState(false);
+  const timer = useRef(null);
+
+  useEffect(() => () => clearTimeout(timer.current), []);
+
+  const copyHash = async () => {
+    try {
+      await navigator.clipboard.writeText(sha256);
+      setCopied(true);
+      clearTimeout(timer.current);
+      timer.current = setTimeout(() => setCopied(false), 2000);
+    } catch {
+      window.prompt("Copia el hash SHA-256:", sha256);
+    }
+  };
+
+  return (
+    <Row label="SHA-256:">
+      <span className="hash-line">
+        <code className="hash" title={sha256}>
+          {sha256}
+        </code>
+        <button
+          type="button"
+          className={`copy-inline ${copied ? "is-copied" : ""}`}
+          onClick={copyHash}
+          aria-label="Copiar hash SHA-256"
+          title="Copiar hash SHA-256"
+        >
+          {copied ? <Check size={13} /> : <Copy size={13} />}
+          {copied ? "Copiado" : "Copiar"}
+        </button>
+      </span>
+    </Row>
   );
 }
 
@@ -41,12 +81,23 @@ export default function ReleaseDetails({ release, loading, error, onRetry }) {
 
       {fileName && <Row label="Archivo:">{fileName}</Row>}
 
+      {release?.sha256 && <HashRow sha256={release.sha256} />}
+
       <p className="instruction">
         Pulse el botón &quot;Descargar&quot; para iniciar la descarga del
         instalador.
       </p>
 
-      {release?.description && <p className="notes">{release.description}</p>}
+      {release?.notes ? (
+        <div className="changelog">
+          <h2>Novedades de esta versión</h2>
+          <p>{release.notes}</p>
+        </div>
+      ) : (
+        release?.description && (
+          <p className="notes">{release.description}</p>
+        )
+      )}
 
       {error && (
         <div className="error" role="alert">

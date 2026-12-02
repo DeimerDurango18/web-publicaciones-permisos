@@ -1,6 +1,7 @@
 import Brand from "./components/Brand.jsx";
 import DownloadButton from "./components/DownloadButton.jsx";
 import Footer from "./components/Footer.jsx";
+import InstallNotes from "./components/InstallNotes.jsx";
 import ReleaseDetails from "./components/ReleaseDetails.jsx";
 import { GITHUB_RELEASES_FALLBACK } from "./config.js";
 import { useRelease } from "./hooks/useRelease.js";
@@ -34,6 +35,8 @@ export default function App() {
           fileName={fileName}
         />
       </div>
+
+      <InstallNotes />
 
       <Footer releasesUrl={releasesUrl} />
     </main>
