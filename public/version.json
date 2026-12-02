@@ -1,9 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.4/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.5/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-02",
-  "description": "EPOS Permission Manager 1.0.4 - Publicado automáticamente desde GitHub Release."
+  "sha256": "33093cedca945ca5119e608c0d1966dabb19853529af27338c1e6ec4a044d895",
+  "notes": "Novedades de la versión 1.0.5\n\n- Aviso de nueva versión dentro de la aplicación, con enlace directo de descarga.\n- Respaldo SQL automático en la carpeta backups/ antes de insertar o eliminar permisos.\n- La ventana recuerda su tamaño, posición y el último módulo utilizado.\n- La contraseña SQL se guarda cifrada en el Administrador de credenciales de Windows.\n- Exportación CSV, marcas múltiples y búsqueda con Enter en el navegador de permisos.\n- Tema claro/oscuro persistente y atajos Ctrl+1…5 / F5.\n- Correcciones de contraste y estilo en la interfaz.",
+  "description": "EPOS Permission Manager 1.0.5 - Publicado automáticamente desde GitHub Release."
 }
