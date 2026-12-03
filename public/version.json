@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.11/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.12/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-03",
-  "sha256": "bbb8dc8513486ce1f79f53dec153ba51e27f47e3cc8fec277b4fe9bbc89d42b8",
-  "notes": "Novedades de la versión 1.0.11\r\n\r\n- Al modificar un usuario y elegir bodegas, se agregan automáticamente los permisos base de cada bodega: prefijos A, C, D, E, F, M, N, PED, R y S en el programa 2034, la bodega en 4548 y 3, 4, 5, 6 en 4549.\r\n- Para auxiliares se agrega el bloque 4548 y 2033 en la bodega principal.\r\n- Los permisos ya existentes no se duplican ni se sobrescriben.\r\n- Coordinadores y regentes: al modificar el cargo se guarda también el registro (des_usuario) con el mismo nombre y el tipo de usuario 4.",
-  "description": "EPOS Permission Manager 1.0.11 - Publicado automáticamente desde GitHub Release."
+  "sha256": "75a3c99e6ab9bd3e927dc5e258ac7b2038776ce88ffbf516e7f1b1f84cc1d873",
+  "notes": "Novedades de la versión 1.0.12\r\n\r\n- En Crear / Modificar usuario, al escribir la cédula y presionar Enter o Tab, si el usuario existe sus datos se cargan automáticamente en el formulario.\r\n- El diálogo de bodegas ahora tiene una barra de búsqueda para filtrar por número; lo ya marcado se conserva al filtrar.\r\n- Si la cédula no corresponde a ningún usuario, el formulario conserva lo que ya hayas escrito.\r\n- Se mantienen las reglas de coordinadores y regentes y el bloque de permisos por bodega al modificar usuario.",
+  "description": "EPOS Permission Manager 1.0.12 - Publicado automáticamente desde GitHub Release."
 }
