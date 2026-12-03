@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.8/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.9/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-03",
-  "sha256": "0de1aa2048b28009af7534be54c4fc05fb138cd98a4f6468d22e218096ece08b",
-  "notes": "Novedades de la versión 1.0.8\r\n\r\n- Nuevo contrato Fomag con sus permisos de seguimiento y reportes.\r\n- Selección con chulitos en clonación: marca solo los permisos que quieras insertar.\r\n- Selección con chulitos y eliminación directa en la gestión de usuarios.\r\n- Mismo comportamiento de marcas (Marcar todo / Limpiar marcas) en todos los módulos.\r\n- La selección se conserva al ordenar los listados de permisos.",
-  "description": "EPOS Permission Manager 1.0.8 - Publicado automáticamente desde GitHub Release."
+  "sha256": "64148d8c891256fd03f4aa11dad0528758219ead1ace04288d64010023d9cd16",
+  "notes": "Novedades de la versión 1.0.9\r\n\r\n- Eliminación de permisos más segura: cada borrado se valida por usuario, menú, programa y tema, y se cancela completo si el permiso cambió desde la búsqueda.\r\n- La contraseña de SQL Server ahora está siempre oculta; se quitó el botón para verla.\r\n- Al buscar permisos para asignar se muestra el nombre del usuario seleccionado.\r\n- El contrato Fomag aparece también en el filtro de eliminación de permisos.\r\n- Validaciones adicionales al clonar permisos y al actualizar usuarios para no modificar registros que ya no coinciden.\r\n- Los permisos no se repiten entre bloques del mismo contrato y la selección se conserva al ordenar.",
+  "description": "EPOS Permission Manager 1.0.9 - Publicado automáticamente desde GitHub Release."
 }
