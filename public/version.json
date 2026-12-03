@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.10/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.11/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-03",
-  "sha256": "d95ac854d2d102f15a812f3f3e75db1d512f11e4e1a3477ede54147746743a2c",
-  "notes": "Novedades de la versión 1.0.10\r\n\r\n- Coordinadores y regentes: al modificar el cargo se guarda también el registro (des_usuario) con el mismo nombre y el tipo de usuario 4, tal como el script manual.\r\n- El formulario autocompleta registro y tipo de usuario al elegir COORDINADOR, COORDINADOR UT, REGENTE o REGENTE UT.\r\n- Si el cargo no es de coordinador o regente, el registro y el tipo de usuario se conservan como se escribieron.",
-  "description": "EPOS Permission Manager 1.0.10 - Publicado automáticamente desde GitHub Release."
+  "sha256": "bbb8dc8513486ce1f79f53dec153ba51e27f47e3cc8fec277b4fe9bbc89d42b8",
+  "notes": "Novedades de la versión 1.0.11\r\n\r\n- Al modificar un usuario y elegir bodegas, se agregan automáticamente los permisos base de cada bodega: prefijos A, C, D, E, F, M, N, PED, R y S en el programa 2034, la bodega en 4548 y 3, 4, 5, 6 en 4549.\r\n- Para auxiliares se agrega el bloque 4548 y 2033 en la bodega principal.\r\n- Los permisos ya existentes no se duplican ni se sobrescriben.\r\n- Coordinadores y regentes: al modificar el cargo se guarda también el registro (des_usuario) con el mismo nombre y el tipo de usuario 4.",
+  "description": "EPOS Permission Manager 1.0.11 - Publicado automáticamente desde GitHub Release."
 }
