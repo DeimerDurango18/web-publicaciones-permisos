@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.7/EPOS-Permission-Manager.exe",
-  "releaseDate": "2026-12-02",
-  "sha256": "0f86393d8bf254647317cb453ecaf5ff7f777112792fc5e83abbdf7a98f9da4a",
-  "notes": "Novedades de la versión 1.0.7\r\n\r\n- Aviso de nueva versión dentro de la aplicación, con enlace directo de descarga.\r\n- Respaldo SQL automático en la carpeta backups/ antes de insertar o eliminar permisos.\r\n- La ventana recuerda su tamaño, posición y el último módulo utilizado.\r\n- La contraseña SQL se guarda cifrada en el Administrador de credenciales de Windows.\r\n- Exportación CSV, marcas múltiples y búsqueda con Enter en el navegador de permisos.\r\n- Tema claro/oscuro persistente y atajos Ctrl+1…5 / F5.\r\n- Correcciones de contraste y estilo en la interfaz.\r\n- Aviso de actualización más robusto frente a bloqueos del servidor de descargas.\r\n- Corregido error al recargar bodegas con Ctrl+F5 o F5 fuera del módulo de clonación.",
-  "description": "EPOS Permission Manager 1.0.7 - Publicado automáticamente desde GitHub Release."
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.8/EPOS-Permission-Manager.exe",
+  "releaseDate": "2026-12-03",
+  "sha256": "0de1aa2048b28009af7534be54c4fc05fb138cd98a4f6468d22e218096ece08b",
+  "notes": "Novedades de la versión 1.0.8\r\n\r\n- Nuevo contrato Fomag con sus permisos de seguimiento y reportes.\r\n- Selección con chulitos en clonación: marca solo los permisos que quieras insertar.\r\n- Selección con chulitos y eliminación directa en la gestión de usuarios.\r\n- Mismo comportamiento de marcas (Marcar todo / Limpiar marcas) en todos los módulos.\r\n- La selección se conserva al ordenar los listados de permisos.",
+  "description": "EPOS Permission Manager 1.0.8 - Publicado automáticamente desde GitHub Release."
 }
