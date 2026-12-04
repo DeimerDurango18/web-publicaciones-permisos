@@ -584,13 +584,15 @@ body {
    Actions
    ========================================================= */
 
+.hero-cta {
+  margin-top: 6px;
+}
+
 .actions {
   display: flex;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-  padding-top: 20px;
-  border-top: 1px solid var(--border-soft);
 }
 
 .download {
@@ -610,7 +612,8 @@ body {
   letter-spacing: 0.01em;
   text-decoration: none;
   box-shadow: 0 14px 30px -12px var(--accent-glow);
-  transition: var(--transition);
+  transition: transform var(--transition), box-shadow var(--transition),
+    filter var(--transition);
   cursor: pointer;
 }
 

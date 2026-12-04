@@ -48,6 +48,12 @@ export default function App() {
             {releaseDate && <li>{releaseDate}</li>}
             <li>Instalador verificado con SHA-256</li>
           </ul>
+          <div className="hero-cta">
+            <DownloadButton
+              downloadUrl={release?.downloadUrl}
+              fileName={fileName}
+            />
+          </div>
         </section>
 
         <div className="layout">
@@ -57,10 +63,6 @@ export default function App() {
               loading={loading}
               error={error}
               onRetry={retry}
-            />
-            <DownloadButton
-              downloadUrl={release?.downloadUrl}
-              fileName={fileName}
             />
           </section>
 
