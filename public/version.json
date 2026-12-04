@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.15/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.16/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-04",
-  "sha256": "fa0f7e7b31ab62188306070a9871db66c2df579941add426d900139d847f1a65",
-  "notes": "Novedades de la versión 1.0.15\r\n\r\n- Corregido el error \"invalid command name\" que aparecía al volver a entrar al módulo \"Colocar programa\" y dejaba la lista de programas vacía.\r\n- Selector de bodega rediseñado: orden natural, arranca vacío para evitar menús equivocados y filtra la lista mientras se escribe.\r\n- Botón \"Actualizar bodegas\" integrado en el formulario y recarga de la bodega del usuario con Enter sobre la cédula.\r\n- Formulario del módulo más compacto, con la ayuda integrada en el encabezado de la lista.\r\n- Se mantienen las novedades de la versión 1.0.14: inserción de programas con respaldo SQL y control de duplicados.",
-  "description": "EPOS Permission Manager 1.0.15 - Publicado automáticamente desde GitHub Release."
+  "sha256": "240c180df69f31ba71b6345bdb9bd0bc61ec2f36cff234ab4c7d345663b46593",
+  "notes": "Novedades de la versión 1.0.16\r\n\r\n- Nuevo selector de bodegas unificado en todos los módulos: un diálogo modal con búsqueda, lista marcable y campo para escribir una bodega o menú que no esté en la lista. Reemplaza los desplegables en Clonar permisos, Asignar sin espejo, Eliminar permisos, Gestionar usuario y Colocar programa.\r\n- Selección múltiple de bodegas para coordinadores y regentes, con contador de seleccionadas y resumen en el campo.\r\n- Corregido el solapamiento de las etiquetas \"Sesiones\" y \"Estado\" en la tarjeta de resumen de \"Gestionar usuario\".\r\n- Los campos compuestos se bloquean y restauran correctamente mientras hay una consulta en curso.\r\n- Se mantienen las novedades de la versión 1.0.15: corrección del error \"invalid command name\" en \"Colocar programa\" y selector de bodega con orden natural y búsqueda.",
+  "description": "EPOS Permission Manager 1.0.16 - Publicado automáticamente desde GitHub Release."
 }
