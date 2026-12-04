@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.14/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.15/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-04",
-  "sha256": "5d619aba3438ca12b8f2e4108cbf88586c2564c23700e51c8cf0811ed4f74ac3",
-  "notes": "Novedades de la versión 1.0.14\r\n\r\n- Nuevo módulo \"Colocar programa\": inserta permisos de programa (Autorizo=1, tema=0, ejecutar NULL) para una cédula y un menú o bodega.\r\n- Catálogo con los 30 IDs de programa y marcas visibles; se pueden insertar varios de una vez.\r\n- Al escribir la cédula se cargan el nombre y la bodega del usuario para agilizar el registro.\r\n- Los programas que ya existen para esa clave no se duplican: al final se informa cuántos se insertaron y cuántos ya estaban.\r\n- Respaldo SQL automático antes de cada inserción en la carpeta backups.\r\n- Se mantienen las mejoras de la versión 1.0.13: identidad visual, modo claro/oscuro y autocarga en el formulario de usuario.",
-  "description": "EPOS Permission Manager 1.0.14 - Publicado automáticamente desde GitHub Release."
+  "sha256": "fa0f7e7b31ab62188306070a9871db66c2df579941add426d900139d847f1a65",
+  "notes": "Novedades de la versión 1.0.15\r\n\r\n- Corregido el error \"invalid command name\" que aparecía al volver a entrar al módulo \"Colocar programa\" y dejaba la lista de programas vacía.\r\n- Selector de bodega rediseñado: orden natural, arranca vacío para evitar menús equivocados y filtra la lista mientras se escribe.\r\n- Botón \"Actualizar bodegas\" integrado en el formulario y recarga de la bodega del usuario con Enter sobre la cédula.\r\n- Formulario del módulo más compacto, con la ayuda integrada en el encabezado de la lista.\r\n- Se mantienen las novedades de la versión 1.0.14: inserción de programas con respaldo SQL y control de duplicados.",
+  "description": "EPOS Permission Manager 1.0.15 - Publicado automáticamente desde GitHub Release."
 }
