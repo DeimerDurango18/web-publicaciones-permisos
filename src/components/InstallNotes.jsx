@@ -5,8 +5,10 @@ export default function InstallNotes() {
     <section className="info-grid" aria-label="Antes de instalar">
       <article className="info-card">
         <header className="info-head">
-          <MonitorCheck size={16} aria-hidden="true" />
-          <h2>Requisitos</h2>
+          <span className="info-icon" aria-hidden="true">
+            <MonitorCheck size={16} />
+          </span>
+          <h2>Requisitos del sistema</h2>
         </header>
         <ul className="info-list">
           <li>Windows 10 u 11 de 64 bits.</li>
@@ -19,14 +21,16 @@ export default function InstallNotes() {
 
       <article className="info-card">
         <header className="info-head">
-          <ShieldAlert size={16} aria-hidden="true" />
-          <h2>Advertencia de Windows</h2>
+          <span className="info-icon" aria-hidden="true">
+            <ShieldAlert size={16} />
+          </span>
+          <h2>Aviso de SmartScreen</h2>
         </header>
         <p>
-          El instalador aún no está firmado digitalmente, por lo que Windows
-          puede mostrar &quot;Windows protegió su PC&quot;. Es seguro continuar:
+          El instalador aún no está firmado digitalmente; Windows puede mostrar
+          &quot;Windows protegió su PC&quot;. Es seguro continuar:
         </p>
-        <ol className="info-list">
+        <ol className="info-list info-steps">
           <li>Pulsa &quot;Más información&quot;.</li>
           <li>Elige &quot;Ejecutar de todas formas&quot;.</li>
         </ol>

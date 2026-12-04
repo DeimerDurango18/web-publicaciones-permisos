@@ -3,7 +3,9 @@ import { ExternalLink } from "lucide-react";
 export default function Footer({ releasesUrl }) {
   return (
     <footer>
-      <span>durangosys · centro de descargas</span>
+      <span>
+        © {new Date().getFullYear()} durangosys · Centro de descargas oficial
+      </span>
       {releasesUrl && (
         <a
           className="footer-link"

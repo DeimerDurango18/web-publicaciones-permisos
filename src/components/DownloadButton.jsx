@@ -35,7 +35,7 @@ export default function DownloadButton({ downloadUrl, fileName }) {
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        {disabled ? "Versión no disponible" : "Descargar nueva versión..."}
+        {disabled ? "Versión no disponible" : "Descargar instalador"}
       </a>
 
       <button

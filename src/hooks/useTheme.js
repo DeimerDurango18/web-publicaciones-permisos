@@ -17,7 +17,7 @@ export function useTheme() {
     document.documentElement.dataset.theme = theme;
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", theme === "light" ? "#f5f6fa" : "#0a0b10");
+      ?.setAttribute("content", theme === "light" ? "#f3f5f8" : "#0b1119");
     window.localStorage.setItem(THEME_STORAGE_KEY, theme);
   }, [theme]);
 

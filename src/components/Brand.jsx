@@ -1,13 +1,13 @@
-import ThemeToggle from "./ThemeToggle.jsx";
-
-export default function Brand({ theme, onToggleTheme }) {
+export default function Brand() {
   return (
-    <header className="brand">
-      <div className="brand-copy">
-        <div className="brand-name">durangosys</div>
-        <div className="brand-subtitle">software &amp; technology</div>
-      </div>
-      <ThemeToggle theme={theme} onToggle={onToggleTheme} />
-    </header>
+    <div className="brand">
+      <span className="brand-mark" aria-hidden="true">
+        D
+      </span>
+      <span className="brand-copy">
+        <span className="brand-name">durangosys</span>
+        <span className="brand-subtitle">Software &amp; Technology</span>
+      </span>
+    </div>
   );
 }
