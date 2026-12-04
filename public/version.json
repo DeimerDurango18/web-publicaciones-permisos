@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.13/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.14/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-04",
-  "sha256": "55fc47ac574de03471e90cac5293205b07266e0893d37661783c2d80e091ff9a",
-  "notes": "Novedades de la versión 1.0.13\r\n\r\n- Nueva identidad visual de la aplicación: paleta azul corporativa, barra lateral rediseñada, encabezados y tarjetas con espaciado más limpio.\r\n- Modo claro y oscuro revisados en toda la interfaz, incluidos tablas, formularios y barra de estado.\r\n- Detalles de versión del inicio y diálogos alineados al mismo sistema de diseño.\r\n- Se mantienen las mejoras de la versión 1.0.12: autocarga de datos al ingresar la cédula y búsqueda de bodegas en el diálogo de permisos.",
-  "description": "EPOS Permission Manager 1.0.13 - Publicado automáticamente desde GitHub Release."
+  "sha256": "5d619aba3438ca12b8f2e4108cbf88586c2564c23700e51c8cf0811ed4f74ac3",
+  "notes": "Novedades de la versión 1.0.14\r\n\r\n- Nuevo módulo \"Colocar programa\": inserta permisos de programa (Autorizo=1, tema=0, ejecutar NULL) para una cédula y un menú o bodega.\r\n- Catálogo con los 30 IDs de programa y marcas visibles; se pueden insertar varios de una vez.\r\n- Al escribir la cédula se cargan el nombre y la bodega del usuario para agilizar el registro.\r\n- Los programas que ya existen para esa clave no se duplican: al final se informa cuántos se insertaron y cuántos ya estaban.\r\n- Respaldo SQL automático antes de cada inserción en la carpeta backups.\r\n- Se mantienen las mejoras de la versión 1.0.13: identidad visual, modo claro/oscuro y autocarga en el formulario de usuario.",
+  "description": "EPOS Permission Manager 1.0.14 - Publicado automáticamente desde GitHub Release."
 }
