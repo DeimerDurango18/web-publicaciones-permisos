@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.12/EPOS-Permission-Manager.exe",
-  "releaseDate": "2026-12-03",
-  "sha256": "75a3c99e6ab9bd3e927dc5e258ac7b2038776ce88ffbf516e7f1b1f84cc1d873",
-  "notes": "Novedades de la versión 1.0.12\r\n\r\n- En Crear / Modificar usuario, al escribir la cédula y presionar Enter o Tab, si el usuario existe sus datos se cargan automáticamente en el formulario.\r\n- El diálogo de bodegas ahora tiene una barra de búsqueda para filtrar por número; lo ya marcado se conserva al filtrar.\r\n- Si la cédula no corresponde a ningún usuario, el formulario conserva lo que ya hayas escrito.\r\n- Se mantienen las reglas de coordinadores y regentes y el bloque de permisos por bodega al modificar usuario.",
-  "description": "EPOS Permission Manager 1.0.12 - Publicado automáticamente desde GitHub Release."
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.13/EPOS-Permission-Manager.exe",
+  "releaseDate": "2026-12-04",
+  "sha256": "55fc47ac574de03471e90cac5293205b07266e0893d37661783c2d80e091ff9a",
+  "notes": "Novedades de la versión 1.0.13\r\n\r\n- Nueva identidad visual de la aplicación: paleta azul corporativa, barra lateral rediseñada, encabezados y tarjetas con espaciado más limpio.\r\n- Modo claro y oscuro revisados en toda la interfaz, incluidos tablas, formularios y barra de estado.\r\n- Detalles de versión del inicio y diálogos alineados al mismo sistema de diseño.\r\n- Se mantienen las mejoras de la versión 1.0.12: autocarga de datos al ingresar la cédula y búsqueda de bodegas en el diálogo de permisos.",
+  "description": "EPOS Permission Manager 1.0.13 - Publicado automáticamente desde GitHub Release."
 }
