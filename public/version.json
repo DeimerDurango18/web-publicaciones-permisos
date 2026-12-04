@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.16",
+  "version": "1.0.17",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.16/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.17/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-04",
-  "sha256": "240c180df69f31ba71b6345bdb9bd0bc61ec2f36cff234ab4c7d345663b46593",
-  "notes": "Novedades de la versión 1.0.16\r\n\r\n- Nuevo selector de bodegas unificado en todos los módulos: un diálogo modal con búsqueda, lista marcable y campo para escribir una bodega o menú que no esté en la lista. Reemplaza los desplegables en Clonar permisos, Asignar sin espejo, Eliminar permisos, Gestionar usuario y Colocar programa.\r\n- Selección múltiple de bodegas para coordinadores y regentes, con contador de seleccionadas y resumen en el campo.\r\n- Corregido el solapamiento de las etiquetas \"Sesiones\" y \"Estado\" en la tarjeta de resumen de \"Gestionar usuario\".\r\n- Los campos compuestos se bloquean y restauran correctamente mientras hay una consulta en curso.\r\n- Se mantienen las novedades de la versión 1.0.15: corrección del error \"invalid command name\" en \"Colocar programa\" y selector de bodega con orden natural y búsqueda.",
-  "description": "EPOS Permission Manager 1.0.16 - Publicado automáticamente desde GitHub Release."
+  "sha256": "dc4225727d7ddaf5801090ca2f7fb1b55269af0ec5a2ae1aede2a23bf06af729",
+  "notes": "Novedades de la versión 1.0.17\r\n\r\n- Corregido el error IM002 (\"no se encuentra el nombre del origen de datos...\") que aparecía en equipos sin el \"ODBC Driver 18 for SQL Server\": la app ahora usa automáticamente el controlador de SQL Server que esté instalado (18, 17, 13, 11, Native Client o SQL Server).\r\n- La vista \"Conexión SQL Server\" recomienda instalar el controlador oficial de Microsoft (64 bits) e incluye un enlace directo a la página de descarga.\r\n- Si el equipo no tiene ningún controlador ODBC de SQL Server, se muestra un diálogo claro con un botón para abrir la página oficial de descarga, en lugar del error técnico.\r\n- Se mantienen las novedades de la versión 1.0.16: selector de bodegas unificado en todos los módulos, selección múltiple para coordinadores y regentes y corrección de la tarjeta de \"Gestionar usuario\".",
+  "description": "EPOS Permission Manager 1.0.17 - Publicado automáticamente desde GitHub Release."
 }
