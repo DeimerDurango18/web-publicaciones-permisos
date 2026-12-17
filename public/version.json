@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.18",
+  "version": "1.0.19",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.18/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.19/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-17",
-  "sha256": "cdf58c1d4e18a9504b4b2dcd5fb1e0899e7bd80f0eda90e8b6f268ffe4899184",
-  "notes": "Novedades de la versión 1.0.18\r\n\r\n- Se agrega un módulo exclusivo para que los administradores creen y consulten cuentas de la aplicación.\r\n- La creación de cuentas queda registrada en Auditoría; también se incorporan registros históricos para cuentas existentes.\r\n- Se retiran del inicio de sesión las credenciales predeterminadas visibles.\r\n- Se corrigen y reorganizan módulos de permisos, comparación de usuarios, plantillas y auditoría.\r\n- Se mantienen las mejoras de conexión SQL Server y selección de bodegas de versiones anteriores.",
-  "description": "EPOS Permission Manager 1.0.18 - Publicado automáticamente desde GitHub Release."
+  "sha256": "976ed3b31a3e94824abe3fd5d607f6b03592ec632d472a2a96375ccb546eba21",
+  "notes": "Novedades de la versión 1.0.19\r\n\r\n- Los administradores pueden editar cuentas de la aplicación: cambiar usuario de acceso, nombre completo y rol, y restablecer contraseñas.\r\n- Se pueden activar, desactivar y eliminar cuentas desde el módulo de administración.\r\n- Las operaciones quedan registradas en Auditoría sin almacenar contraseñas; se protegen la cuenta propia y el último administrador activo.\r\n- Las sesiones guardadas de cuentas modificadas se invalidan.\r\n- Se mantienen las mejoras de la versión 1.0.18: creación y consulta de cuentas por administradores, auditoría de creación y retiro de las credenciales predeterminadas visibles del inicio de sesión.",
+  "description": "EPOS Permission Manager 1.0.19 - Publicado automáticamente desde GitHub Release."
 }
