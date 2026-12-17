@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.17/EPOS-Permission-Manager.exe",
-  "releaseDate": "2026-12-04",
-  "sha256": "dc4225727d7ddaf5801090ca2f7fb1b55269af0ec5a2ae1aede2a23bf06af729",
-  "notes": "Novedades de la versión 1.0.17\r\n\r\n- Corregido el error IM002 (\"no se encuentra el nombre del origen de datos...\") que aparecía en equipos sin el \"ODBC Driver 18 for SQL Server\": la app ahora usa automáticamente el controlador de SQL Server que esté instalado (18, 17, 13, 11, Native Client o SQL Server).\r\n- La vista \"Conexión SQL Server\" recomienda instalar el controlador oficial de Microsoft (64 bits) e incluye un enlace directo a la página de descarga.\r\n- Si el equipo no tiene ningún controlador ODBC de SQL Server, se muestra un diálogo claro con un botón para abrir la página oficial de descarga, en lugar del error técnico.\r\n- Se mantienen las novedades de la versión 1.0.16: selector de bodegas unificado en todos los módulos, selección múltiple para coordinadores y regentes y corrección de la tarjeta de \"Gestionar usuario\".",
-  "description": "EPOS Permission Manager 1.0.17 - Publicado automáticamente desde GitHub Release."
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.18/EPOS-Permission-Manager.exe",
+  "releaseDate": "2026-12-17",
+  "sha256": "cdf58c1d4e18a9504b4b2dcd5fb1e0899e7bd80f0eda90e8b6f268ffe4899184",
+  "notes": "Novedades de la versión 1.0.18\r\n\r\n- Se agrega un módulo exclusivo para que los administradores creen y consulten cuentas de la aplicación.\r\n- La creación de cuentas queda registrada en Auditoría; también se incorporan registros históricos para cuentas existentes.\r\n- Se retiran del inicio de sesión las credenciales predeterminadas visibles.\r\n- Se corrigen y reorganizan módulos de permisos, comparación de usuarios, plantillas y auditoría.\r\n- Se mantienen las mejoras de conexión SQL Server y selección de bodegas de versiones anteriores.",
+  "description": "EPOS Permission Manager 1.0.18 - Publicado automáticamente desde GitHub Release."
 }
