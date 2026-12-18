@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.20/EPOS-Permission-Manager.exe",
-  "releaseDate": "2026-12-17",
-  "sha256": "a3e71a283240d3bdec07470de0b7fbc9f3df9e84d3b284c6da2ec575379d8589",
-  "notes": "Novedades de la versión 1.0.20\r\n\r\n- Las cuentas, sesiones y auditoría de la aplicación se almacenan en `data/app_data.json`; no se crean ni eliminan tablas en SQL Server.\r\n- La configuración `.env` y la contraseña SQL ya no se incluyen en el ejecutable publicado.\r\n- Las cuentas y auditoría anteriores que estaban en tablas eliminadas no se migran automáticamente; se requiere respaldo para recuperarlas.\r\n- Los administradores pueden editar cuentas de la aplicación: cambiar usuario de acceso, nombre completo y rol, y restablecer contraseñas.\r\n- Se pueden activar, desactivar y eliminar cuentas desde el módulo de administración.\r\n- Las operaciones quedan registradas en Auditoría sin almacenar contraseñas; se protegen la cuenta propia y el último administrador activo.\r\n- Las sesiones guardadas de cuentas modificadas se invalidan.\r\n- Se mantienen las mejoras de la versión 1.0.18: creación y consulta de cuentas por administradores, auditoría de creación y retiro de las credenciales predeterminadas visibles del inicio de sesión.",
-  "description": "EPOS Permission Manager 1.0.20 - Publicado automáticamente desde GitHub Release."
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.21/EPOS-Permission-Manager.exe",
+  "releaseDate": "2026-12-18",
+  "sha256": "14667fb2f5a3884574f9ad9cb55a17fde425e5c3aff7ac659660619ff25ea6f6",
+  "notes": "Novedades de la versión 1.0.21\r\n\r\n- Las cuentas, sesiones y auditoría ahora se comparten entre equipos mediante la base separada `EPOS_APP_AUTH`; POS01 no se modifica.\r\n- El esquema se prepara una sola vez con `EPOS_APP_AUTH_setup.sql`; la aplicación no crea ni elimina tablas automáticamente.\r\n- La configuración `.env` y las contraseñas SQL no se incluyen en el ejecutable.\r\n- Los datos de los JSON locales de la versión anterior no se importan automáticamente; hay que seleccionar una copia para migrarla una sola vez.\r\n- Los administradores pueden editar cuentas de la aplicación: cambiar usuario de acceso, nombre completo y rol, y restablecer contraseñas.\r\n- Se pueden activar, desactivar y eliminar cuentas desde el módulo de administración.\r\n- Las operaciones quedan registradas en Auditoría sin almacenar contraseñas; se protegen la cuenta propia y el último administrador activo.\r\n- Las sesiones guardadas de cuentas modificadas se invalidan.\r\n- Se mantienen las mejoras de la versión 1.0.18: creación y consulta de cuentas por administradores, auditoría de creación y retiro de las credenciales predeterminadas visibles del inicio de sesión.",
+  "description": "EPOS Permission Manager 1.0.21 - Publicado automáticamente desde GitHub Release."
 }
