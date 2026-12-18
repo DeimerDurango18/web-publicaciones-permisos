@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.22/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.23/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-18",
-  "sha256": "0931088263aff2c8f350a27dba141ffb42fd5d7372fb1efa3a243f7ff3042d90",
-  "notes": "Novedades de la versión 1.0.22\r\n\r\n- La auditoría identifica el equipo por la IP de origen obtenida por la API; ya no hay login ni permisos por rol.\r\n- La interfaz de auditoría y su contador agrupan las operaciones por IP.\r\n- Se excluyeron del migrador los registros históricos de cuentas y contraseñas de la aplicación; los datos legados no se borran automáticamente.\r\n- Las credenciales SQL de la base de auditoría permanecen en el servidor y no se copian al ejecutable.",
-  "description": "EPOS Permission Manager 1.0.22 - Publicado automáticamente desde GitHub Release."
+  "sha256": "3fb259c9c6ae2136ad7f0337b5a57da2d73ad25bdd5b4b768ce61dc56db281c4",
+  "notes": "Novedades de la versión 1.0.23\r\n\r\n- La aplicación inicia sin depender de una API o servidor de auditoría adicional.\r\n- Solo utiliza la conexión SQL existente a POS01; no crea ni elimina tablas.\r\n- La IP de origen se obtiene de la sesión SQL y los eventos se guardan localmente con rotación en `logs/audit.jsonl`.\r\n- El historial y el contador de auditoría son locales a cada equipo; no se consolidan entre equipos.",
+  "description": "EPOS Permission Manager 1.0.23 - Publicado automáticamente desde GitHub Release."
 }
