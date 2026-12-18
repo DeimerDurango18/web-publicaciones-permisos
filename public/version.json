@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.25/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.26/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-18",
-  "sha256": "42af93ef654824bf37e506c5bc1fa1e2e24dec23b7f39d2457e35b7d8ab8e1a4",
-  "notes": "Novedades de la versión 1.0.25\r\n\r\n- Si no hay contraseña SQL guardada, la app la solicita al abrir, en un campo enmascarado.\r\n- Después de conectarse correctamente, guarda la contraseña cifrada en el Administrador de credenciales de Windows para ese usuario.\r\n- La contraseña no se incluye en el ejecutable; si se cancela el ingreso o SQL rechaza el acceso, se abre la configuración de conexión.",
-  "description": "EPOS Permission Manager 1.0.25 - Publicado automáticamente desde GitHub Release."
+  "sha256": "327903b8cc22a403d916f18606de1941b8a76685d3e40450a7adb58383b419bf",
+  "notes": "Novedades de la versión 1.0.26\n\n- Nueva arquitectura separada por dominio: modulos en app/modules/ (auth, audit, users, permissions, templates, backup) y vistas independientes en app/ui/views/.\n- Autenticacion y autorizacion de la app: login obligatorio, roles (admin, operador, consulta), contraseñas con hash PBKDF2-SHA256.\n- Auditoría de cambios: registra quien, cuando y que cambio (valores antes y despues) en tabla AppAuditoria.\n- Busqueda tipo LIKE en permisos: escribir \"actas\" muestra todo lo que contenga esa palabra.\n- Filtro por contratos: desplegable con Fuerzas Militares, PONAL, Ecopetrol, Compensar, Sanitas, Univalle, Fomag.\n- Plantillas personalizadas: crear, guardar, listar y eliminar plantillas propias desde la UI.\n- Comparar usuarios integrado en la ventana principal (sin ventana separada).\n- Contador de auditoria por usuario: cuantas operaciones hizo cada uno, con filtro por rango de fechas (calendario emergente) y exportacion a CSV.\n- Contrasena SQL cargada desde el Administrador de credenciales de Windows (no se ve en la app).\n- Conexion automatica a la base de datos al abrir la aplicacion.\n- Selector de tema claro/oscuro en la barra lateral.\n- Respaldos: exportar/importar permisos a JSON/CSV, respaldo SQL previo a operaciones destructivas, restaurar desde respaldo.\n- Diagnostico del sistema: estado de conexion, permisos de escritura (INSERT/DELETE), version, usuario actual, cambio de contraseña de la app.\n- Vistas mejoradas con tarjetas, colores del tema y espaciado consistente.",
+  "description": "EPOS Permission Manager 1.0.26 - Publicado automáticamente desde GitHub Release."
 }
