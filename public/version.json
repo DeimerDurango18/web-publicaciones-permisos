@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.23/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.24/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-18",
-  "sha256": "3fb259c9c6ae2136ad7f0337b5a57da2d73ad25bdd5b4b768ce61dc56db281c4",
-  "notes": "Novedades de la versión 1.0.23\r\n\r\n- La aplicación inicia sin depender de una API o servidor de auditoría adicional.\r\n- Solo utiliza la conexión SQL existente a POS01; no crea ni elimina tablas.\r\n- La IP de origen se obtiene de la sesión SQL y los eventos se guardan localmente con rotación en `logs/audit.jsonl`.\r\n- El historial y el contador de auditoría son locales a cada equipo; no se consolidan entre equipos.",
-  "description": "EPOS Permission Manager 1.0.23 - Publicado automáticamente desde GitHub Release."
+  "sha256": "37d928093713fd6b13a843ee5ac93568d7f48aa5b6c90be7cef63ef55cce0895",
+  "notes": "Novedades de la versión 1.0.24\r\n\r\n- Si SQL Server rechaza el inicio de sesión al abrir la aplicación, se muestra la configuración de conexión para corregir las credenciales, sin repetir la carga que generaba otra ventana de error.\r\n- La contraseña SQL nunca se incluye en el ejecutable; tras una conexión exitosa se guarda cifrada en el Administrador de credenciales de Windows.\r\n- Se mantiene la auditoría local por IP, sin API adicional ni cambios en las tablas de POS01.",
+  "description": "EPOS Permission Manager 1.0.24 - Publicado automáticamente desde GitHub Release."
 }
