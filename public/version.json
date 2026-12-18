@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.24/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.25/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-18",
-  "sha256": "37d928093713fd6b13a843ee5ac93568d7f48aa5b6c90be7cef63ef55cce0895",
-  "notes": "Novedades de la versión 1.0.24\r\n\r\n- Si SQL Server rechaza el inicio de sesión al abrir la aplicación, se muestra la configuración de conexión para corregir las credenciales, sin repetir la carga que generaba otra ventana de error.\r\n- La contraseña SQL nunca se incluye en el ejecutable; tras una conexión exitosa se guarda cifrada en el Administrador de credenciales de Windows.\r\n- Se mantiene la auditoría local por IP, sin API adicional ni cambios en las tablas de POS01.",
-  "description": "EPOS Permission Manager 1.0.24 - Publicado automáticamente desde GitHub Release."
+  "sha256": "42af93ef654824bf37e506c5bc1fa1e2e24dec23b7f39d2457e35b7d8ab8e1a4",
+  "notes": "Novedades de la versión 1.0.25\r\n\r\n- Si no hay contraseña SQL guardada, la app la solicita al abrir, en un campo enmascarado.\r\n- Después de conectarse correctamente, guarda la contraseña cifrada en el Administrador de credenciales de Windows para ese usuario.\r\n- La contraseña no se incluye en el ejecutable; si se cancela el ingreso o SQL rechaza el acceso, se abre la configuración de conexión.",
+  "description": "EPOS Permission Manager 1.0.25 - Publicado automáticamente desde GitHub Release."
 }
