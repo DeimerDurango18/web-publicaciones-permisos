@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.21/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.22/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-18",
-  "sha256": "14667fb2f5a3884574f9ad9cb55a17fde425e5c3aff7ac659660619ff25ea6f6",
-  "notes": "Novedades de la versión 1.0.21\r\n\r\n- Las cuentas, sesiones y auditoría ahora se comparten entre equipos mediante la base separada `EPOS_APP_AUTH`; POS01 no se modifica.\r\n- El esquema se prepara una sola vez con `EPOS_APP_AUTH_setup.sql`; la aplicación no crea ni elimina tablas automáticamente.\r\n- La configuración `.env` y las contraseñas SQL no se incluyen en el ejecutable.\r\n- Los datos de los JSON locales de la versión anterior no se importan automáticamente; hay que seleccionar una copia para migrarla una sola vez.\r\n- Los administradores pueden editar cuentas de la aplicación: cambiar usuario de acceso, nombre completo y rol, y restablecer contraseñas.\r\n- Se pueden activar, desactivar y eliminar cuentas desde el módulo de administración.\r\n- Las operaciones quedan registradas en Auditoría sin almacenar contraseñas; se protegen la cuenta propia y el último administrador activo.\r\n- Las sesiones guardadas de cuentas modificadas se invalidan.\r\n- Se mantienen las mejoras de la versión 1.0.18: creación y consulta de cuentas por administradores, auditoría de creación y retiro de las credenciales predeterminadas visibles del inicio de sesión.",
-  "description": "EPOS Permission Manager 1.0.21 - Publicado automáticamente desde GitHub Release."
+  "sha256": "0931088263aff2c8f350a27dba141ffb42fd5d7372fb1efa3a243f7ff3042d90",
+  "notes": "Novedades de la versión 1.0.22\r\n\r\n- La auditoría identifica el equipo por la IP de origen obtenida por la API; ya no hay login ni permisos por rol.\r\n- La interfaz de auditoría y su contador agrupan las operaciones por IP.\r\n- Se excluyeron del migrador los registros históricos de cuentas y contraseñas de la aplicación; los datos legados no se borran automáticamente.\r\n- Las credenciales SQL de la base de auditoría permanecen en el servidor y no se copian al ejecutable.",
+  "description": "EPOS Permission Manager 1.0.22 - Publicado automáticamente desde GitHub Release."
 }
