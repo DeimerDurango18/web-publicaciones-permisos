@@ -1,11 +1,11 @@
 {
   "application": "EPOS Permission Manager",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "publisher": "durangosys",
   "fileName": "EPOS-Permission-Manager.exe",
-  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.27/EPOS-Permission-Manager.exe",
+  "downloadUrl": "https://github.com/DeimerDurango18/web-publicaciones-permisos/releases/download/v1.0.28/EPOS-Permission-Manager.exe",
   "releaseDate": "2026-12-18",
-  "sha256": "8c9288f1a6d98f9e6290798feeb025196d0a93054d12494a4a022252cd3a2a42",
-  "notes": "Novedades de la versión 1.0.27\n\n- Conexión más robusta al abrir la app en un equipo nuevo: si no hay contraseña guardada ni DB_PASSWORD, se pide una vez y se guarda cifrada en el Administrador de credenciales de Windows.\n- La credencial guardada queda ligada al usuario SQL; al cambiar DB_USERNAME se ignora la anterior y se vuelve a pedir la contraseña.\n- El campo de contraseña permanece siempre enmascarado, pero ahora se puede escribir con el botón \"Cambiar\" cuando ya existía una configurada.\n- Al marcar \"Autenticación de Windows (Trusted_Connection)\" se ignoran usuario y contraseña SQL, evitando mezclar ambos modos.\n- Los errores de inicio de sesión (18456 / 28000) muestran servidor, base, modo de autenticación y pasos concretos para corregirlos, sin revelar la contraseña.\n- Auditoría local por IP de la sesión SQL, sin login propio ni API externa.\n- Módulos de aplicación separados por dominio (auditoría, usuarios, permisos, plantillas y respaldos) y vistas independientes.\n- Búsqueda tipo LIKE, filtro por contratos, plantillas personalizadas, comparación de usuarios, respaldos, diagnóstico y contador de auditoría.\n- Interfaz con tema claro/oscuro y validaciones previas a operaciones destructivas.",
-  "description": "EPOS Permission Manager 1.0.27 - Publicado automáticamente desde GitHub Release."
+  "sha256": "9babe84445a11a900223b38bd7833be5bfaea407d8c1d7836a47c2d1314203ca",
+  "notes": "Novedades de la versión 1.0.28\n\n- La contraseña SQL vuelve a ir precargada en el ejecutable, como en las versiones 1.0.17 y anteriores: los usuarios no la escriben ni la ven.\n- Se quitaron el aviso de contraseña al iniciar y el botón para cambiarla desde la interfaz; el campo queda enmascarado y de solo lectura.\n- El .env local de desarrollo puede reemplazar la conexión, pero no se incluye en el instalador.\n- Los errores 18456 / 28000 indican servidor, base, modo de autenticación y la acción correcta sin pedir credenciales al usuario.\n- Auditoría local por IP de la sesión SQL, sin login propio ni API externa.\n- Módulos de aplicación separados por dominio (auditoría, usuarios, permisos, plantillas y respaldos) y vistas independientes.\n- Búsqueda tipo LIKE, filtro por contratos, plantillas personalizadas, comparación de usuarios, respaldos, diagnóstico y contador de auditoría.\n- Interfaz con tema claro/oscuro y validaciones previas a operaciones destructivas.",
+  "description": "EPOS Permission Manager 1.0.28 - Publicado automáticamente desde GitHub Release."
 }
